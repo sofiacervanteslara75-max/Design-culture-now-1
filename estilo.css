@@ -1,0 +1,212 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+
+
+body {
+    font-family: Arial, sans-serif;
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+ 
+/* Contenedor principal con fondo */
+.contenedor-principal {
+    width: 100%;
+    min-height: 100vh;
+    padding: 0 20px;
+    background-image: url("https://ejemplo.com/fondo-letras-libros.jpg");
+    background-color: #e6d5f7;
+    background-size: cover;
+    background-position: center;
+    background-repeat: repeat;
+    position: relative;
+}
+ 
+/* Cabecera morada */
+.cabecera-morada {
+    width: 100%;
+    background-color: #9763f0;
+    padding: 25px 0;
+    text-align: center;
+    margin-bottom: 30px;
+}
+ 
+.cabecera-morada h1 {
+    color: #2d0963;
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+ 
+/* Botones de autores - con estado activo */
+.menu-autores {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+ 
+.boton-autor {
+    background-color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    color: #2d0c5e;
+    cursor: pointer;
+    font-size: 1em;
+    transition: all 0.3s ease;
+}
+ 
+.boton-autor.activo, .boton-autor:hover {
+    background-color: #2d0c5e;
+    color: #ffffff;
+}
+ 
+/* Contenido principal en columnas */
+.contenido-principal {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 25px;
+    margin-bottom: 40px;
+}
+ 
+/* Columna fotos - imágenes ajustadas */
+.columna-fotos {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    height: fit-content;
+}
+ 
+.foto-autor {
+    width: 100%;
+    height: auto;
+    border: 2px solid #2d0c5e;
+    border-radius: 5px;
+    display: none; /* Ocultas por defecto */
+}
+ 
+.foto-autor.activa {
+    display: block; /* Solo se ve la activa */
+    object-fit: cover; /* Ajusta la imagen sin deformar */
+}
+ 
+/* Columna descripciones - solo se ve la activa */
+.columna-descripciones {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    height: fit-content;
+}
+ 
+.tarjeta-descripcion {
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 20px;
+    border-radius: 5px;
+    color: #2d0c5e;
+    display: none; /* Ocultas por defecto */
+}
+ 
+.tarjeta-descripcion.activa {
+    display: block; /* Solo se ve la activa */
+}
+ 
+.tarjeta-descripcion h3 {
+    margin-bottom: 10px;
+    font-size: 1.2em;
+    color: #2d0c5e;
+}
+ 
+/* Columna portadas - imágenes ajustadas */
+.columna-libros {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    height: fit-content;
+}
+ 
+.portada-libro {
+    width: 100%;
+    height: auto;
+    border: 2px solid #2d0c5e;
+    border-radius: 5px;
+    display: none; /* Ocultas por defecto */
+}
+ 
+.portada-libro.activa {
+    display: block; /* Solo se ve la activa */
+    object-fit: cover; /* Ajusta la imagen sin deformar */
+}
+ 
+/* Sección de boletos */
+.seccion-boletos {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin-bottom: 30px;
+}
+ 
+.tarjeta-boletos {
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 20px;
+    border-radius: 5px;
+    color: #2d0c5e;
+}
+ 
+.tarjeta-boletos h3 {
+    margin-bottom: 15px;
+    font-size: 1.2em;
+}
+ 
+.imagen-mapa {
+    width: 100%;
+    height: auto;
+    border: 2px solid #2d0c5e;
+    border-radius: 5px;
+    object-fit: cover;
+}
+ 
+/* Pie de página */
+.pie-pagina-morado {
+    width: 100%;
+    background-color: #b288f9;
+    padding: 20px 0;
+    text-align: center;
+}
+ 
+.logo-pie {
+    height: 40px;
+    width: auto;
+}
+
+
+
+
+ 
+/* Ajustes móviles */
+@media (max-width: 992px) {
+    .contenido-principal {
+        grid-template-columns: 1fr 2fr;
+    }
+    .columna-libros {
+        grid-column: 1 / -1;
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    .portada-libro {
+        max-width: 200px;
+    }
+    .seccion-boletos {
+        grid-template-columns: 1fr;
+    }
+}

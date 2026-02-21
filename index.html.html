@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design culture now</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <div class="contenedor-principal">
+        <!-- Cabecera morada -->
+        <header class="cabecera-morada">
+            <h1><em></em>Design culture now </em></h1>
+            <!-- Botones de autores con funcionalidad -->
+            <nav class="menu-autores">
+                <button class="boton-autor activo" onclick="mostrarAutor('guy')">Guy Julier</button>
+                <button class="boton-autor" onclick="mostrarAutor('mads')">Mads Nygaard Folkmann</button>
+                <button class="boton-autor" onclick="mostrarAutor('alison')">Alison J. Clarke</button>
+                <button class="boton-autor" onclick="mostrarAutor('ezio')">Ezio Manzini</button>
+            </nav>
+        </header>
+ 
+        <!-- Contenido principal -->
+        <main class="contenido-principal">
+            <!-- Columna fotos (ajustadas a cada autor) -->
+            <aside class="columna-fotos">
+                <img src="images (1).jpg" alt="Guy Julier" class="foto-autor activa" id="foto-guy">
+                <img src="images (2).jpg" alt="Mads Nygaard Folkmann" class="foto-autor" id="foto-mads">
+                <img src="images (3).jpg" alt="Alison J. Clarke" class="foto-autor" id="foto-alison">
+                <img src="images (4).jpg" alt="Ezio Manzini" class="foto-autor" id="foto-ezio">
+            </aside>
+ 
+            <!-- Columna descripciones (solo se ve la del autor seleccionado) -->
+            <section class="columna-descripciones">
+                <div class="tarjeta-descripcion activa" id="desc-guy">
+                    <h3>Guy Julier</h3>
+                    <p>Julier es autor de varios libros, entre ellos figuran la traducciones a español, La Cultura del Diseño (Gustavo Gili) y Nuevo Diseño Español (Destino) y Economías del Diseño (Experimenta). Especialista en diseño social, activista y de innovación en el sector público, Guy Julier es toda una autoridad en la cultura del diseño y ha desarollado un programa de investigación para el Museo Victoria & Albert de Londres que se ocupa de temas de actualidad en el diseño, vinculando el museo, la universidad y a los profesionales de las industrias creativas.
+
+Julier ha sido también Profesor de Estudios de Diseño en la Universidad del Sur de Dinamarca en Kolding y Cátedratico Honorario del Glasgow School of Art.
+ Hace unos años instituyó y puso en marcha Diseño Leeds, una unidad de consultoría e investigación especializada en el sector del diseño público, social y ambiental.</p>
+                </div>
+                <div class="tarjeta-descripcion" id="desc-mads">
+                    <h3>Mads Nygaard Folkmann</h3>
+                    <p>Investigador clave, junto a Julier, en la definición y desarrollo de enfoques metodológicos en Design Culture.
+                          Se centra en el análisis práctico de la cultura del diseño, sus agencias y estructuras.Es profesor en el Departamento de Diseño, Medios y Ciencias de la Educación de la University of Southern Denmark en Dinamarca, donde investiga y enseña temas relacionados con el diseño desde perspectivas culturales, históricas y filosóficas.
+
+Su trabajo se centra en comprender el diseño como fenómeno cultural y estético: cómo influye en la sociedad, cómo se percibe y qué papel juega en la experiencia humana.
+
+Autor de libros sobre teoría del diseño, incluyendo obras como Design Aesthetics: Theoretical Basics and Studies in Implication, publicadas por MIT Press, en las que explora la estética del diseño y cómo éste moldea la percepción y la cultura.
+
+Ha publicado otros títulos y artículos académicos que abordan la historia, cultura y filosofía del diseño. </p>
+                </div>
+                <div class="tarjeta-descripcion" id="desc-alison">
+                    <h3>Alison J. Clarke</h3>
+                    <p>Recorre su experiencia en la intersección de la antropología y el diseño, en trabajos sobre "Design Anthropology" y las culturas de objetos en el siglo XXI. 
+                        Es fundamental para entender cómo el diseño configura la vida social. <em> Su trabajo se centra en la historia y cultura del diseño, especialmente en cómo los objetos y el diseño influyen en la vida social y cotidiana.</em>
+                        <em>Es autora de estudios reconocidos sobre cultura material y diseño social.</em> </p><b></b>
+                </div>
+                <div class="tarjeta-descripcion" id="desc-ezio">
+                    <h3>Ezio Manzini</h3>
+                    <p>Aborda educación en el diseño para la innovación social, su trabajo sobre cómo las comunidades y organizaciones desarrollan una "cultura de diseño" como una forma reflexiva de ser, conocer y actuar; es fundamental para la vertiente contemporánea del Design Culture.
+                        Propone que el diseño no solo se limite a objetos, sino que puede ser una herramienta para resolver problemas sociales y ambientales involucrando a comunidades y diversas disciplinas.
+
+Introdujo el concepto de “diseño difuso”, la idea de que todos pueden participar en procesos de diseño para mejorar la vida social y la sostenibilidad.
+                    </p>
+                </div>
+            </section>
+ 
+            <!-- Columna portadas (ajustadas y sincronizadas) -->
+            <aside class="columna-libros">
+                <img src="libro 1.jpg" alt="La cultura del diseño" class="portada-libro activa" id="libro-guy">
+                <img src="libro 2.jpg" alt="Designkultur" class="portada-libro" id="libro-mads">
+                <img src="libro 3.jpg" alt="Design Anthropology" class="portada-libro" id="libro-alison">
+                <img src="libro 4.gif" alt="Diseño e innovación social" class="portada-libro" id="libro-ezio">
+            </aside>
+        </main>
+ 
+        <!-- Sección de boletos -->
+        <section class="seccion-boletos">
+            <div class="tarjeta-boletos">
+                <h3>Venta de boletos</h3>
+                <p>Costo del boleto</p>
+                <p>Persona</p>
+            </div>
+            <img src="ubicacion.jpeg" alt="Mapa de ubicación" class="imagen-mapa">
+        </section>
+ 
+        <!-- Pie de página -->
+        <footer class="pie-pagina-morado">
+            <img src="images (6).jpg" alt="Design culture now" class="logo-pie">
+        </footer>
+    </div>
+ 
+    <!-- Script para funcionalidad de botones -->
+    <script>
+        function mostrarAutor(autor) {
+            // Ocultar todas las fotos, descripciones y portadas
+            document.querySelectorAll('.foto-autor, .tarjeta-descripcion, .portada-libro').forEach(elemento => {
+                elemento.classList.remove('activa');
+            });
+            // Quitar estado activo de todos los botones
+            document.querySelectorAll('.boton-autor').forEach(boton => {
+                boton.classList.remove('activo');
+            });
+ 
+            // Mostrar elementos del autor seleccionado
+            document.getElementById(`foto-${autor}`).classList.add('activa');
+            document.getElementById(`desc-${autor}`).classList.add('activa');
+            document.getElementById(`libro-${autor}`).classList.add('activa');
+            // Activar botón seleccionado
+            event.target.classList.add('activo');
+        }
+    </script>
+</body>
+</html>
